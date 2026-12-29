@@ -1,0 +1,6 @@
+{
+  "name": "PrimeLink",
+  "description": "Interactive demo rewards, tasks, and mini-games hub featuring Spin Wheel, Lucky Box, Crash Game, Memory Game, Sliding Puzzle, Wallet, Leaderboard, and Daily Bonus.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

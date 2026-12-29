@@ -1,0 +1,16 @@
+export const APP_ASSETS = {
+  gamepadBanner: '/src/assets/images/hero_gamepad_banner_1798527257970.jpg',
+  dailyBonusGift: '/src/assets/images/daily_bonus_gift_1798527257831.jpg',
+  luckyTreasureBox: '/src/assets/images/lucky_treasure_box_1798527260303.jpg',
+  userAvatar: '/src/assets/images/user_avatar_portrait_1798527258941.jpg',
+  referFriendsHero: '/src/assets/images/refer_friends_hero_1798527259267.jpg',
+  crashRocket: '/src/assets/images/crash_rocket_card_1798527261645.jpg',
+  crashAviatorBg: '/src/assets/images/crash_aviator_bg_1798528171204.jpg',
+  quizEiffel: '/src/assets/images/quiz_eiffel_paris_1798528172141.jpg',
+  quizSaturn: '/src/assets/images/quiz_saturn_space_1798528171060.jpg',
+  quizFuji: '/src/assets/images/quiz_fuji_japan_1798528171959.jpg',
+  quizPyramids: '/src/assets/images/quiz_pyramids_egypt_1798528172502.jpg',
+  quizAurora: '/src/assets/images/quiz_aurora_norway_1798528171931.jpg',
+  towerBuilderIcon: '/src/assets/images/tower_builder_icon_1798531476574.jpg',
+  chickenRoadIcon: '/src/assets/images/chicken_road_icon_1798531476022.jpg',
+} as const;
